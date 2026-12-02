@@ -1,0 +1,18 @@
+version: 0.2
+
+phases:
+  install:
+    commands:
+      - echo "Static portfolio site - no dependencies to install"
+  build:
+    commands:
+      - echo "Checking that index.html exists..."
+      - test -f index.html
+  post_build:
+    commands:
+      - echo "Preparing artifacts for deployment..."
+      - chmod +x scripts/*.sh
+
+artifacts:
+  files:
+    - '**/*'
