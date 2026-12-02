@@ -1,9 +1,8 @@
 {
   "name": "ibad-portfolio",
   "version": "1.0.0",
-  "description": "Static portfolio website of Ibad Ur Rahman",
   "private": true,
   "scripts": {
-    "build": "echo 'Static site - nothing to build'"
+    "build": "mkdir -p dist && cp index.html dist/"
   }
 }
